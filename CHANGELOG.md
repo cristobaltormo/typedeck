@@ -6,6 +6,9 @@
 - A printed case for the Leonardo with the USB Host Shield, in `hardware/case`: STEP, STL and 3MF files, the parametric source, the
   screws, the print settings and the assembly steps.
 
+### Security
+- `serde_json` 1.0.157 and `serde` 1.0.230, for RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659.
+
 ### Windows
 - The scheduled task keeps its security descriptor even when the account name of the token cannot be resolved.
 
