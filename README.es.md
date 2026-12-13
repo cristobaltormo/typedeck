@@ -103,6 +103,12 @@ Typedeck hace una cosa: macros en el teclado que tienes, en cualquier escritorio
 
 Apila el shield sobre la Leonardo, enchufa el teclado al shield y la Leonardo al ordenador. Detrás de un conmutador KVM o de un hub, lee antes [hardware](docs/HARDWARE.md). Sin placa sirve cualquier teclado, con cable, inalámbrico o el del portátil.
 
+Hay una [caja impresa en 3D](hardware/case/README.es.md) para las dos placas, en STEP, STL y 3MF, con los tornillos y los ajustes de impresión. Si no tienes impresora, puedes encargarla en [Capalia 3D](https://capalia3d.com/en?ref=CRISTOBAL-835) (la tienda de un amigo, enlace de afiliado).
+
+<p align="center">
+  <img src="docs/images/case.png" alt="La caja impresa, abierta y cerrada" width="80%">
+</p>
+
 ## Empezar
 
 ### 1. Instalar
@@ -179,6 +185,7 @@ Cada límite con su motivo y qué hacer está en [docs/LIMITS.md](docs/LIMITS.md
 | [Instalar y configurar](docs/INSTALL.md) | cada sistema, permisos, arrancar con la sesión |
 | [Macros](docs/MACROS.md) | cada tipo de acción, gestos, capas y condiciones |
 | [Hardware](docs/HARDWARE.md) | la placa, el shield, alimentación, KVM, grabado |
+| [Caja impresa en 3D](hardware/case/README.es.md) | ficheros STEP, STL y 3MF, tornillos, ajustes de impresión y montaje |
 | [Compatibilidad](docs/COMPATIBILITY.md) | qué está probado dónde |
 | [Límites](docs/LIMITS.md) | lo que no puede hacer cada modo de captura |
 | [Seguridad](docs/SECURITY.md) | el modelo, qué está protegido y qué no |
@@ -199,4 +206,4 @@ make check
 
 ## Licencia
 
-El programa, el editor y la documentación son MIT, mira [LICENSE](LICENSE). El firmware de `firmware/` se compila con la USB Host Shield Library 2.0 y por eso es GPL-2.0, mira [NOTICE](NOTICE).
+El programa, el editor, la caja impresa y la documentación son MIT, mira [LICENSE](LICENSE). El firmware de `firmware/` se compila con la USB Host Shield Library 2.0 y por eso es GPL-2.0, mira [NOTICE](NOTICE).

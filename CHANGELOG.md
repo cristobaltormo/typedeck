@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Hardware
+- A printed case for the Leonardo with the USB Host Shield, in `hardware/case`: STEP, STL and 3MF files, the parametric source, the
+  screws, the print settings and the assembly steps.
+
 ### Windows
 - The scheduled task keeps its security descriptor even when the account name of the token cannot be resolved.
 

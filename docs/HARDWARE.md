@@ -5,7 +5,8 @@
   header, which is why the shield needs one.
 - Any wired USB keyboard. The tested one (BY Tech, SINO WEALTH controller) declares 500 mA.
 
-Stack the shield on the Leonardo, plug the keyboard into the shield and the Leonardo into the computer.
+Stack the shield on the Leonardo, plug the keyboard into the shield and the Leonardo into the computer. A [printed case](../hardware/case)
+for both boards is in `hardware/case`, with the files, the screws and the print settings.
 
 ## Flashing
 

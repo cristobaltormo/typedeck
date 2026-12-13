@@ -4,3 +4,6 @@
 *.png binary
 *.woff2 binary
 *.ps1 text eol=crlf
+*.stl binary
+*.3mf binary
+*.step binary

@@ -103,6 +103,12 @@ Typedeck does one thing: macros on the keyboard you have, on every desktop. The 
 
 Stack the shield on the Leonardo, plug the keyboard into the shield and the Leonardo into the computer. Behind a KVM switch or a hub, read [hardware](docs/HARDWARE.md) first. Without the board, any keyboard works, wired, wireless or the laptop's own.
 
+There is a [printed case](hardware/case) for the two boards, as STEP, STL and 3MF, with the screws and print settings. Without a printer you can order it from [Capalia 3D](https://capalia3d.com/en?ref=CRISTOBAL-835) (a friend's shop, referral link).
+
+<p align="center">
+  <img src="docs/images/case.png" alt="The printed case, open and closed" width="80%">
+</p>
+
 ## Quick start
 
 ### 1. Install
@@ -179,6 +185,7 @@ Every limit with its reason and what to do about it is in [docs/LIMITS.md](docs/
 | [Install and set up](docs/INSTALL.md) | every platform, permissions, starting with your session |
 | [Macros](docs/MACROS.md) | every kind of action, gestures, layers and conditions |
 | [Hardware](docs/HARDWARE.md) | the board, the shield, power, KVM switches, flashing |
+| [Printed case](hardware/case) | STEP, STL and 3MF files, screws, print settings and assembly |
 | [Compatibility](docs/COMPATIBILITY.md) | what is tested where |
 | [Limits](docs/LIMITS.md) | what each capture mode cannot do |
 | [Security](docs/SECURITY.md) | the model, what is protected and what is not |
@@ -197,4 +204,4 @@ make check
 
 ## License
 
-The program, the editor and the documentation are MIT licensed, see [LICENSE](LICENSE). The firmware in `firmware/` is built with the USB Host Shield Library 2.0 and is therefore GPL-2.0, see [NOTICE](NOTICE).
+The program, the editor, the printed case and the documentation are MIT licensed, see [LICENSE](LICENSE). The firmware in `firmware/` is built with the USB Host Shield Library 2.0 and is therefore GPL-2.0, see [NOTICE](NOTICE).
